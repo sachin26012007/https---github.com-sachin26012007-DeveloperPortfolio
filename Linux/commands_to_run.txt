@@ -1,0 +1,10 @@
+Run these in Linux/WSL and save the actual output:
+pwd
+whoami
+hostname
+uname -a
+date
+ls -la
+df -h
+free -h
+ip addr

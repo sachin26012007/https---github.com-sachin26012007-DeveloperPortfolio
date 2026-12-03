@@ -1,0 +1,10 @@
+LINUX SYSTEM PROFILE
+Student: [Sachin Yadav]
+Date: [03-12-2026]
+OS: [cat /etc/os-release]
+Kernel: [uname -r]
+Hostname: [hostname]
+User: [whoami]
+Working directory: [pwd]
+
+Paste actual command outputs below. Do not invent outputs.

@@ -1,0 +1,1 @@
+Replace resume_template.pdf with your completed resume and name it resume.pdf. Include only accurate details you are comfortable publishing.
